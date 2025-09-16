@@ -1,16 +1,30 @@
 # loginregister_flutter
 
-A new Flutter project.
+# LANGKAH PENGERJAAN
 
-## Getting Started
+1. Membuat file bernama loginregister_flutter, kemudian ke folder lib membuat folder berama data kemudian didalamnya terdapat user_data.dart, file main.dart, login_page.dart, dan home_page.dart
 
-This project is a starting point for a Flutter application.
+2. file main.dart titik masuk aplikasi
+3. file user_data berguna untuk menyimpan data sementara, dan file register_page.dart untuk menaambahkan akun baru kemudian home_page berfungsi untuktampilan setelah user berhasil login.
+4. login_page untuk pintu masuk utama
+5. Dibagian pubspec.yml tambahkan dependency google_fonts: ^6.2.1, untuk mengatur teks supaya menggunakan font dari Google Fonts.
+6. setelah semua file selesai dibuat, jalankan perintah flutter pub get terlebih dahulu pada terminal lalu flutter run, akan otomatis masuk ke prangkat pengujian yang anda pakai untuk menampilkan hasilnya.
 
-A few resources to get you started if this is your first Flutter project:
+7. Maka akan menampilkan halaman login
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![image](images/01.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+8. kemudian kalau user klik pada sign up, akan diarahkan ke halaman registrasi dan untuk menginputkan fulname, email dan password.
+
+![image](images/02.png)
+
+9. Lalu jika sudah mempunyai akun, untuk lagin bisa masuk dengan akun barunya seperti gambar ini.
+
+![image](images/001.png)
+
+
+10. sudah berhasil login akan muncul halaman home seperti gambar dibawah ini.
+
+![image](images/04.png)
+
+
